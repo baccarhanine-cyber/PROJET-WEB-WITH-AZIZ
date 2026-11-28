@@ -44,4 +44,4 @@ Les événements sont définis dans `js/events.js` : onze événements sont actu
 
 Les réservations actives diminuent les places disponibles. L’annulation les libère à nouveau. Les données se trouvent dans le stockage local du navigateur sous la clé `eventpass.reservations.v3` : elles ne sont ni envoyées à un serveur ni partagées entre navigateurs ou appareils. Effacer les données du site dans le navigateur supprime également les réservations de démonstration.
 
-Le formulaire de contact ne transmet pas les messages. Les billets et confirmations ne constituent pas des titres d’accès réels. Pour imprimer un billet, utilisez le bouton d’impression sur sa carte ; le navigateur ouvre alors sa boîte de dialogue d’impression.
+Le formulaire de contact ne transmet pas les messages. Les billets et confirmations ne constituent pas des titres d’accès réels. Le bouton Imprimer mon billet ouvre la boîte de dialogue du navigateur. Aucune mise en page spéciale pour imprimer : le navigateur imprime la page entière.

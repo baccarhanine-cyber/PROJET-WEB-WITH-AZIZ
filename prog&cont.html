@@ -1,77 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Programme et contact | EventPass</title>
-    <link rel="stylesheet" href="css/programme.css">
+    <link rel="stylesheet" href="css/programme.css" />
     <script src="js/events.js"></script>
     <script src="js/storage.js"></script>
     <script src="js/programme.js"></script>
-    <link rel="icon" href="assets/images/logo.png">
-</head>
-<body onload="agenda()">
+    <link rel="icon" href="assets/images/logo.png" />
+  </head>
+  <body onload="agenda()">
     <header>
-        <div class="brand">
-            <a href="index.html#accueil-hero" class="brand-icon" aria-label="Retour à l'accueil"><img src="assets/images/logo.png" alt="Logo EventPass"></a>
-            <h1>EventPass</h1>
-        </div>
-        <nav><ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="events.html">Événements</a></li>
-            <li><a href="reservation.html">Réservation</a></li>
-            <li><a href="billets.html">Mes billets</a></li>
-            <li><a href="prog&cont.html" class="active" aria-current="page">Programme et contact</a></li>
-        </ul></nav>
+      <div class="brand">
+        <a
+          href="index.html#accueil-hero"
+          class="brand-icon"
+          aria-label="Retour à l'accueil"
+          ><img src="assets/images/logo.png" alt="Logo EventPass"
+        /></a>
+        <h1>EventPass</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="events.html">Événements</a></li>
+          <li><a href="reservation.html">Réservation</a></li>
+          <li><a href="billets.html">Mes billets</a></li>
+          <li>
+            <a href="prog&cont.html" class="active" aria-current="page"
+              >Programme et contact</a
+            >
+          </li>
+        </ul>
+      </nav>
     </header>
     <section>
-        <h2>Programme</h2>
-        <label for="month">Mois</label>
-        <input id="month" name="month" type="month" onchange="agenda()">
-        <div id="agenda"></div>
-        <h2>Questions fréquentes</h2>
-<h3>Prix ?</h3><p>Standard et Premium en TND</p>
-<h3>Réserver ?</h3><p>Choisissez un événement dans Réservation</p>
-<h3>Accès ?</h3><p>Présentez la référence fictive</p>
-<h3>Imprimer ?</h3><p>Utilisez la commande Imprimer du navigateur</p>
-<h3>Annuler ?</h3><p>Utilisez Mes billets</p>
-        <h2 id="contact">Contact</h2>
-        <form class="panel" onsubmit="contact(); return false;">
+      <h2>Programme</h2>
+      <label for="month">Mois</label>
+      <input id="month" name="month" type="month" onchange="agenda()" />
+      <div id="agenda"></div>
+      <h2>Questions fréquentes</h2>
+      <h3>Prix ?</h3>
+      <p>Standard et Premium en TND</p>
+      <h3>Réserver ?</h3>
+      <p>Choisissez un événement dans Réservation</p>
+      <h3>Accès ?</h3>
+      <p>Présentez la référence fictive</p>
+      <h3>Imprimer ?</h3>
+      <p>Utilisez la commande Imprimer du navigateur</p>
+      <h3>Annuler ?</h3>
+      <p>Utilisez Mes billets</p>
+      <h2 id="contact">Contact</h2>
+      <form
+        class="panel"
+        onsubmit="
+          contact();
+          return false;
+        "
+      >
         <label for="contactName">Nom</label>
-        <input id="contactName" name="contactName" type="text" required>
+        <input id="contactName" name="contactName" type="text" required />
         <label for="contactEmail">E-mail</label>
-        <input id="contactEmail" name="contactEmail" type="email" required>
+        <input id="contactEmail" name="contactEmail" type="email" required />
         <label for="subject">Sujet</label>
-        <input id="subject" name="subject" type="text" required>
+        <input id="subject" name="subject" type="text" required />
         <label for="message">Message</label>
         <textarea id="message" name="message" required rows="5"></textarea>
         <button type="submit">Valider</button>
-        </form>
-        <p id="contactStatus"></p>
+      </form>
+      <p id="contactStatus"></p>
     </section>
     <footer class="site-footer">
-        <div class="footer-main">
-            <div class="footer-about">
-                <a class="footer-brand" href="index.html">EventPass</a>
-                <p>Vos événements, vos places, vos souvenirs.</p>
-                <a class="footer-contact" href="prog&cont.html#contact">Une question ? Contactez-nous</a>
-            </div>
-            <div class="footer-partners">
-                <h2>Nos partenaires</h2>
-                <div class="footer-sponsors">
-                    <a class="footer-sponsor" href="https://www.polytecsousse.tn/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le site de Polytechnique Sousse (nouvel onglet)">
-                        <img src="assets/images/polytechnique-sousse.png" alt="" width="88" height="88"><span>Polytechnique Sousse</span>
-                    </a>
-                    <a class="footer-sponsor" href="https://www.etoile-du-sahel.com/fr/index.php" target="_blank" rel="noopener noreferrer" aria-label="Visiter le site de l’Étoile Sportive du Sahel (nouvel onglet)">
-                        <img src="assets/images/etoile-sportive-du-sahel.png" alt="" width="88" height="88"><span>Étoile Sportive du Sahel</span>
-                    </a>
-                    <a class="footer-sponsor" href="https://www.ftf.org.tn/fr/club/a-sportif-de-gabes/" target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche officielle de l’Avenir Sportif de Gabès (nouvel onglet)">
-                        <img src="assets/images/as-gabes.png" alt="" width="88" height="88"><span>Avenir Sportif de Gabès</span>
-                    </a>
-                </div>
-            </div>
+      <div class="footer-main">
+        <div class="footer-about">
+          <a class="footer-brand" href="index.html">EventPass</a>
+          <p>Vos événements, vos places, vos souvenirs.</p>
+          <a class="footer-contact" href="prog&cont.html#contact"
+            >Une question ? Contactez-nous</a
+          >
         </div>
-        <div class="footer-bottom"><span>© 2026 EventPass</span><a href="prog&cont.html#contact">Contact</a></div>
+        <div class="footer-partners">
+          <h2>Nos partenaires</h2>
+          <div class="footer-sponsors">
+            <a
+              class="footer-sponsor"
+              href="https://www.polytecsousse.tn/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visiter le site de Polytechnique Sousse (nouvel onglet)"
+            >
+              <img
+                src="assets/images/polytechnique-sousse.png"
+                alt=""
+                width="88"
+                height="88"
+              /><span>Polytechnique Sousse</span>
+            </a>
+            <a
+              class="footer-sponsor"
+              href="https://www.etoile-du-sahel.com/fr/index.php"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visiter le site de l’Étoile Sportive du Sahel (nouvel onglet)"
+            >
+              <img
+                src="assets/images/etoile-sportive-du-sahel.png"
+                alt=""
+                width="88"
+                height="88"
+              /><span>Étoile Sportive du Sahel</span>
+            </a>
+            <a
+              class="footer-sponsor"
+              href="https://www.ftf.org.tn/fr/club/a-sportif-de-gabes/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir la fiche officielle de l’Avenir Sportif de Gabès (nouvel onglet)"
+            >
+              <img
+                src="assets/images/as-gabes.png"
+                alt=""
+                width="88"
+                height="88"
+              /><span>Avenir Sportif de Gabès</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 EventPass</span
+        ><a href="prog&cont.html#contact">Contact</a>
+      </div>
     </footer>
-</body>
+  </body>
 </html>
