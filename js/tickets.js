@@ -1,3 +1,4 @@
+// Tjib les reservations w twarri les billets elli mazelt active w ttab9ou m3a recherche.
 function afficherBillets() {
     var liste = lireReservations();
     var zone = document.getElementById("tickets");
@@ -23,6 +24,7 @@ function afficherBillets() {
     }
 }
 
+// T7adher carte billet wa7da: chnowa el event, chkoun 3mel réservation, el prix w les boutons.
 function creerBillet(billet, evenement, index) {
     var carte = document.createElement("article");
     carte.className = "ticket-card";
@@ -102,6 +104,7 @@ function creerBillet(billet, evenement, index) {
     return carte;
 }
 
+// Fonction sghira t3awen tebni element DOM b tari9a wa7da kol marra.
 function creerElement(balise, classe, texte) {
     var element = document.createElement(balise);
     element.className = classe;
@@ -109,6 +112,7 @@ function creerElement(balise, classe, texte) {
     return element;
 }
 
+// Tzid ma3louma jdida fi carte el billet: esmha w 9imetha.
 function ajouterChamp(conteneur, libelle, valeur) {
     var champ = document.createElement("div");
     champ.className = "ticket-field";
@@ -117,6 +121,7 @@ function ajouterChamp(conteneur, libelle, valeur) {
     conteneur.appendChild(champ);
 }
 
+// T7ell impression fel navigateur; bla CSS mta3 impression, el page lkol tetba3.
 function imprimerBillet(index) {
     var billet = document.getElementById("ticket-" + index);
     if (billet == null) {
@@ -136,12 +141,13 @@ function imprimerBillet(index) {
     window.print();
 }
 
+// Tes2el el user y2akked; ba3d telghi el billet ken mazal actif w l event mazel jey.
 function demanderAnnulation(i) {
     var liste = lireReservations();
     if (liste == null || liste[i] == null) {
         return;
     }
-    // prompt est présenté dans le cours, diapositive 19.
+    // Prompt ywarri sou2el lel user w yakhou el ijeba mte3ou.
     var reponse = prompt("Écrivez OUI pour annuler " + liste[i].reference, "");
     if (reponse == "OUI" && liste[i].status == "active" && futur(trouverEvent(liste[i].eventId))) {
         liste[i].status = "cancelled";

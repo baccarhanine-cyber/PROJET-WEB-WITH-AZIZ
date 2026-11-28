@@ -1,4 +1,7 @@
-// Les données communes aux cinq pages.
+// Hedhi liste mta3 les events lkol; les pages lkol ya5dhou menha ma3loumet.
+// Kol event fih ra9m, esm, naw3, blassa, wa9t, 9addech blayes, prix w taswira.
+// StartsAt w endsAt fihom wa9t mratteb b format ISO; featured y9oul ken el event yodhher fel accueil.
+// Les prix bel millimes; programme w conditions fihom ma3loumet zeyda 3la l event.
 var events = [
   {
     id: "01",
@@ -211,7 +214,7 @@ var events = [
   },
 ];
 
-// Chercher un événement par son identifiant.
+// Tlawwej 3la event b ra9mou; ken ma fama ch, tarja3 null.
 function trouverEvent(id) {
   for (var i = 0; i < events.length; i++) {
     if (events[i].id == id) {
@@ -222,19 +225,23 @@ function trouverEvent(id) {
 }
 
 function prixTND(prix) {
+  // Prix makhzoun bel millimes; na9smou 3la 1000 bech yodhher b TND.
   return prix / 1000 + " TND";
 }
 
 function dateEvent(event) {
+  // Tarja3 ken nhar men date mratba kima ISO.
   return event.startsAt.substring(0, 10);
 }
 
 function futur(event) {
+  // Tethabet ken el event mawjoud w wa9tou mazal ma fet.
   return event != null && new Date(event.startsAt) > new Date();
 }
 
-// Enlever les espaces au début et à la fin (substring et charAt).
+// Tna7i les espaces men louel w men lekher, ama tkhallehom ken fel west.
 function sansEspaces(texte) {
+  // Tna7i les espaces men louel w lekher; elli fel west ma tbaddelhomch.
   while (texte.charAt(0) == " ") {
     texte = texte.substring(1, texte.length);
   }

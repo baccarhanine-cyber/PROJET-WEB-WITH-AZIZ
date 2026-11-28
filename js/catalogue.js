@@ -1,5 +1,7 @@
+// N7ammelou el filtre mel adresse marra bark, bech ma n3awdouch nbadlou choix l user.
 var filtresURLCharges = false;
 
+// Tlawwej 3la valeur mta3 parametre fel adresse, kima category=Sport.
 function lireParametre(nom) {
     var chaine = window.location.search.substring(1);
     if (chaine == "") {
@@ -15,6 +17,7 @@ function lireParametre(nom) {
     return "";
 }
 
+// Ken fama categorie fel adresse, n5alliwhi ye5tarha wa7dou fel filtre.
 function chargerFiltresURL() {
     if (filtresURLCharges) {
         return;
@@ -26,7 +29,7 @@ function chargerFiltresURL() {
     filtresURLCharges = true;
 }
 
-// Lire les filtres, puis parcourir le tableau des événements.
+// N9raw les filtres w nkhalliw ken les events elli ytab9ou m3ahom.
 function filtrer() {
     chargerFiltresURL();
     var recherche = document.getElementById("search").value.toUpperCase();
@@ -50,7 +53,7 @@ function filtrer() {
     afficher(liste);
 }
 
-// Échanger deux éléments si leur ordre est incorrect.
+// Nratbou les events 7asb wa9t wala prix Standard, b tabdil blayes binethom.
 function trier(liste) {
     var choix = document.getElementById("sort").value;
     for (var i = 0; i < liste.length; i++) {
@@ -70,6 +73,7 @@ function trier(liste) {
     }
 }
 
+// N7adhrou cartes mta3 les resultats, nwarriw 9addech fama w nfarrghou details l9dom.
 function afficher(liste) {
     var html = "";
     for (var i = 0; i < liste.length; i++) {
@@ -86,6 +90,7 @@ function afficher(liste) {
     fermerDetails();
 }
 
+// Tlawwej 3la event b ra9mou w twarri ma3loumetou lkol.
 function detailsEvent(id) {
     var e = trouverEvent(id);
     document.getElementById("details").innerHTML =
@@ -96,10 +101,12 @@ function detailsEvent(id) {
         prixTND(e.prices.premium) + '</p><button onclick="fermerDetails()">Fermer</button>';
 }
 
+// Tfarragh blassa details ki tsakkerha wala ta3mel recherche jdida.
 function fermerDetails() {
     document.getElementById("details").innerHTML = "";
 }
 
+// Tnarja3 les filtres kima kenou feloul w ta3mel recherche men jdid.
 function effacer() {
     document.getElementById("search").value = "";
     document.getElementById("category").value = "";

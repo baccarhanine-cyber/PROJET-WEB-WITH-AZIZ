@@ -1,3 +1,4 @@
+// Twarri programme lkol, wala ken les events mta3 chhar elli e5tarou el user.
 function agenda() {
     var mois = document.getElementById("month").value;
     var html = "";
@@ -14,6 +15,7 @@ function agenda() {
     document.getElementById("agenda").innerHTML = html;
 }
 
+// Formulaire tajribi: yethabet elli les cases ma3mrin w ywarri message, ama ma yab3ath chay.
 function contact() {
     if (sansEspaces(document.getElementById("contactName").value) == "" ||
         sansEspaces(document.getElementById("subject").value) == "" ||
@@ -21,7 +23,7 @@ function contact() {
         document.getElementById("contactStatus").textContent = "Remplissez tous les champs.";
         return;
     }
-    // Le navigateur valide les champs required et email avant onsubmit.
+    // El navigateur yethabet mel champs elli lezem yet3ammrou w mel email 9bal ma ykammel.
     document.getElementById("contactStatus").textContent =
         "Formulaire validé pour la démonstration.";
 }

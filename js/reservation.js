@@ -1,4 +1,4 @@
-// Remplir la liste à partir du tableau commun.
+// T3ammer liste mta3 les events fel menu, w ta3mel 7seb awal marra.
 function initialiserReservation() {
     var html = '<option value="">Choisir un événement</option>';
     for (var i = 0; i < events.length; i++) {
@@ -8,7 +8,7 @@ function initialiserReservation() {
     calculer();
 }
 
-// Calculer le prix sans enregistrer de réservation.
+// Les variables hedhouma yesta3mlouhom calculer() w reserver() bech yesta3mlou nafs el 7seb.
 var unite = 0;
 var subtotal = 0;
 var discount = 0;
@@ -16,11 +16,13 @@ var total = 0;
 var confirme = false;
 
 function calculer() {
+    // N9raw chnowa e5tar l user fel formulaire.
     var e = trouverEvent(document.getElementById("event").value);
     var q = parseFloat(document.getElementById("quantity").value);
     var tier = document.getElementById("tier").value;
     var promo = sansEspaces(document.getElementById("promo").value).toUpperCase();
     document.getElementById("error").textContent = "";
+    // Ken ma e5tar 7atta event, ma nkamlouch el 7seb.
     if (e == null) {
         document.getElementById("summary").textContent = "Choisissez un événement.";
         document.getElementById("eventInfo").textContent = "";
@@ -32,6 +34,7 @@ function calculer() {
         document.getElementById("summary").textContent = "Quantité : entier de 1 à 5.";
         return false;
     }
+    // N5tarou prix 7asb naw3 el billet, n7asbou el majmou3 w remise ken fama.
     unite = e.prices.standard;
     if (tier == "premium") {
         unite = e.prices.premium;
@@ -53,6 +56,7 @@ function calculer() {
 }
 
 function reserver() {
+    // Nethabtou mel 7seb, les blayes w ma3loumet el user 9bal ma nsajlou el billet.
     if (confirme || !calculer()) {
         return;
     }
@@ -67,7 +71,7 @@ function reserver() {
         document.getElementById("error").textContent = "Événement passé ou places insuffisantes.";
         return;
     }
-    // Référence unique, même après une annulation.
+    // Nlawjou 3la ra9m ma testa3malch 9bal, 7atta ken billet 9dim telgha.
     var numero = liste.length + 1;
     var reference = "EP-" + numero;
     var i = 0;
@@ -86,6 +90,7 @@ function reserver() {
         document.getElementById("error").textContent = "Saisissez un nom et un prénom.";
         return;
     }
+    // Hedhom ma3loumet el reservation elli bech nkhaznouhom fel navigateur.
     var billet = {
         reference: reference,
         eventId: e.id,

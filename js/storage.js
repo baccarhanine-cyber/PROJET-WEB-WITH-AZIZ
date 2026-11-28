@@ -1,6 +1,8 @@
-// Exception autorisée : localStorage et JSON (cahier des charges, p. 4).
+// Houni nkhaznou les reservations fel navigateur; JSON y7awwel liste l texte w l3aks.
 var cle = "eventpass.reservations.v3";
 
+// Tjib les reservations mel localStorage. Tarja3 liste fergha ken ma fama chay,
+// w tarja3 null ken fama mochkel, bech ma nbadlouch données ma9rouyin ghalet.
 function lireReservations() {
     try {
         var texte = localStorage.getItem(cle);
@@ -12,11 +14,12 @@ function lireReservations() {
             return liste;
         }
     } catch (erreur) {
-        // Ne pas écraser des données illisibles.
+        // Ken les données ma yethamlouch, ma nfasa5ouhomch.
     }
     return null;
 }
 
+// T7awwel liste l texte w tkhazzenha; true ya3ni tkhaznet bel behi.
 function sauverReservations(liste) {
     try {
         localStorage.setItem(cle, JSON.stringify(liste));
@@ -26,6 +29,7 @@ function sauverReservations(liste) {
     }
 }
 
+// T7seb 9addech mazelou blayes ba3d ma tna7i les billets elli mazelt active.
 function places(event) {
     var liste = lireReservations();
     if (liste == null) {
@@ -40,7 +44,7 @@ function places(event) {
     return reste;
 }
 
-// Une carte est construite uniquement avec les données fictives.
+// T7adher carte HTML mta3 event; avecDetails t9ol ken nzidou bouton details.
 function carte(event, avecDetails) {
     var html = '<article class="event-card"><img src="' + event.image + '" alt="' + event.imageAlt + '">';
     html += "<h3>" + event.title + "</h3>";
