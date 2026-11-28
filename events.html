@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Événements | EventPass</title>
+    <link rel="stylesheet" href="css/events.css">
+    <script src="js/events.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/catalogue.js"></script>
+    <link rel="icon" href="assets/images/logo.png">
+</head>
+<body onload="filtrer()">
+    <header>
+        <div class="brand">
+            <a href="index.html#accueil-hero" class="brand-icon" aria-label="Retour à l'accueil"><img src="assets/images/logo.png" alt="Logo EventPass"></a>
+            <h1>EventPass</h1>
+        </div>
+        <nav><ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="events.html" class="active" aria-current="page">Événements</a></li>
+            <li><a href="reservation.html">Réservation</a></li>
+            <li><a href="billets.html">Mes billets</a></li>
+            <li><a href="prog&cont.html">Programme et contact</a></li>
+        </ul></nav>
+    </header>
+    <section>
+        <div class="intro"><h2>Explorez les événements</h2></div>
+        <form class="panel" onsubmit="filtrer(); return false;">
+        <div class="filter-field"><label for="search">Rechercher</label>
+        <input id="search" name="search" type="search" onchange="filtrer()"></div>
+        <div class="filter-field"><label for="category">Catégorie</label>
+        <select id="category" name="category" onchange="filtrer()">
+<option value="">Toutes</option>
+<option value="Sport">Sport</option>
+<option value="Formation">Formation</option>
+<option value="Orientation">Orientation</option>
+<option value="Vie campus">Vie campus</option>
+<option value="Visite">Visite</option>
+<option value="Sensibilisation">Sensibilisation</option>
+<option value="Mobilité">Mobilité</option>
+<option value="Conférence">Conférence</option>
+</select></div>
+        <div class="filter-field"><label for="city">Ville</label>
+        <select id="city" name="city" onchange="filtrer()">
+            <option value="">Toutes</option>
+            <option value="Sousse">Sousse</option>
+            <option value="Non précisée">Non précisée</option>
+            
+        </select></div>
+        <div class="filter-field"><label for="date">Date</label>
+        <input id="date" name="date" type="date" onchange="filtrer()"></div>
+        <div class="filter-field"><label for="maxPrice">Prix maximum (TND)</label>
+        <input id="maxPrice" name="maxPrice" type="number" min="0" step="0.001" onchange="filtrer()"></div>
+        <div class="filter-field"><label for="sort">Trier par</label>
+        <select id="sort" name="sort" onchange="filtrer()">
+            <option value="date">Date</option>
+            <option value="price">Prix</option>
+        </select></div>
+        <button type="submit">Rechercher</button>
+        <button type="button" onclick="effacer()">Réinitialiser</button>
+        </form>
+        <p id="count"></p>
+        <div id="details"></div>
+        <div id="results"></div>
+    </section>
+    <footer>
+        <p class="footer-brand">Event Pass</p>
+        <p class="footer-sponsors-title">Nos sponsors</p>
+        <div class="footer-sponsors">
+            <div class="footer-sponsor">
+                <img src="assets/images/polytechnique-sousse.png" alt="Logo Polytechnique Sousse" width="88" height="88">
+                <span>Polytechnique Sousse</span>
+            </div>
+            <div class="footer-sponsor">
+                <img src="assets/images/etoile-sportive-du-sahel.png" alt="Logo Étoile Sportive du Sahel" width="88" height="88">
+                <span>Étoile Sportive du Sahel</span>
+            </div>
+            <div class="footer-sponsor">
+                <img src="assets/images/as-gabes.png" alt="Logo AS Gabès" width="88" height="88">
+                <span>AS Gabès</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

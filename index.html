@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accueil | EventPass</title>
+    <link rel="stylesheet" href="css/accueil.css">
+    <script src="js/events.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/home.js"></script>
+    <link rel="icon" href="assets/images/logo.png">
+</head>
+<body onload="accueil()">
+    <header>
+        <div class="brand">
+            <a href="index.html#accueil-hero" class="brand-icon" aria-label="Retour à l'accueil"><img src="assets/images/logo.png" alt="Logo EventPass"></a>
+            <h1>EventPass</h1>
+        </div>
+        <nav><ul>
+            <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
+            <li><a href="events.html">Événements</a></li>
+            <li><a href="reservation.html">Réservation</a></li>
+            <li><a href="billets.html">Mes billets</a></li>
+            <li><a href="prog&cont.html">Programme et contact</a></li>
+        </ul></nav>
+    </header>
+    <section>
+        <div class="hero" id="accueil-hero"><h2>Les meilleures expériences<br>commencent ici.</h2>
+        <p><a class="button" href="events.html">Explorer les événements →</a></p><img src="assets/images/hero.png" alt="Visite industrielle — photo fournie"></div>
+        <div id="featured"></div>
+        <button onclick="precedent()">Précédent</button>
+        <button onclick="suivant()">Suivant</button>
+        <h2>Prochain événement</h2>
+        <p id="next"></p>
+        <h2>À venir</h2>
+        <div id="upcoming"></div>
+        <h2>Catégories</h2>
+        <div class="category-links"><a href="events.html?category=Sport">Sport</a><a href="events.html?category=Formation">Formation</a><a href="events.html?category=Orientation">Orientation</a><a href="events.html?category=Vie%20campus">Vie campus</a><a href="events.html?category=Visite">Visite</a><a href="events.html?category=Sensibilisation">Sensibilisation</a><a href="events.html?category=Mobilit%C3%A9">Mobilité</a><a href="events.html?category=Conf%C3%A9rence">Conférence</a></div>
+        <h2>Comment ça marche ?</h2>
+        <div class="step"><p class="kicker">01 / EXPLORER</p><h3>Trouvez votre événement</h3><p>Filtrez les activités selon vos envies.</p></div><div class="step"><p class="kicker">02 / RÉSERVER</p><h3>Choisissez vos places</h3><p>Standard ou Premium, à vous de choisir.</p></div><div class="step"><p class="kicker">03 / PARTICIPER</p><h3>Retrouvez votre billet</h3><p>Votre référence est disponible dans Mes billets.</p></div>
+    </section>
+    <footer>
+        <p class="footer-brand">Event Pass</p>
+        <p class="footer-sponsors-title">Nos sponsors</p>
+        <div class="footer-sponsors">
+            <div class="footer-sponsor">
+                <img src="assets/images/polytechnique-sousse.png" alt="Logo Polytechnique Sousse" width="88" height="88">
+                <span>Polytechnique Sousse</span>
+            </div>
+            <div class="footer-sponsor">
+                <img src="assets/images/etoile-sportive-du-sahel.png" alt="Logo Étoile Sportive du Sahel" width="88" height="88">
+                <span>Étoile Sportive du Sahel</span>
+            </div>
+            <div class="footer-sponsor">
+                <img src="assets/images/as-gabes.png" alt="Logo AS Gabès" width="88" height="88">
+                <span>AS Gabès</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
