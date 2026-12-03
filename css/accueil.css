@@ -3,7 +3,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, #f7f5ec 0%, #f7f5ec 100%);
+  background: #f7f5ec ;
   color: #3a382f;
   font-family: Arial, sans-serif;
   line-height: 1.6;
