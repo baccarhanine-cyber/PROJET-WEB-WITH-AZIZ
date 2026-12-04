@@ -76,7 +76,7 @@ function creerBillet(billet, evenement, index) {
     reference.appendChild(creerElement("span", "", "Référence de réservation"));
     reference.appendChild(creerElement("strong", "", billet.reference));
     pied.appendChild(reference);
-    pied.appendChild(creerElement("p", "ticket-note", "Billet de démonstration — réservation fictive."));
+    
 
     var actions = document.createElement("div");
     actions.className = "ticket-actions";
